@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gastronomia | Encanto Natalino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <nav class="navbar md:navbar-expand bg-1 navbar-dark navbar-natal">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">INÍCIO</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="historia.html">HISTORIA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="costumes.html">TRADIÇÃO</a>
+                        </li>
+                        <li class="nav-item">
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="comidas.html" aria-disabled="false">GASTRONOMIA</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="quemsomos.html">QUEM SOMOS?</a></li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+  <header class="container site-header">
+    <h1 class="titulo">GASTRONOMIA</h1>
+    <p class="texto" style="text-align: center;">O Natal se destaca não apenas pelos piscas-piscas ou pelo famoso Papai
+      Noel, mas também por seus pratos tradicionais, que fazem sucesso em todo lugar. Aqui estão alguns dos principais
+      pratos:</p>
+  </header>
+
+  <main class="container my-5">
+    <h2 class="titulo-secundario">AVES</h2>
+
+    <section aria-labelledby="receita-peru-assado" class="card-geral">
+      <h2 id="receita-peru-assado" class="titulo-secundario text-start">PERU ASSADO</h2>
+      <p class="texto-pequeno">O campeão simbólico da mesa natalina, presente em todas as ceias em família, o
+        <strong>Peru Assado</strong>. Veja a
+        seguir a sua receita:
+      </p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3 ">
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active">Essencial</span> 1 peru inteiro (cerca de 4
+                    a 5 kg)</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 4 dentes de alho amassados
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 cebola picada</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> 1 xícara de vinho
+                    branco seco</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 100 g de manteiga</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> sal e pimenta-do-reino a
+                    gosto</li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-warning">Opcional</span> Tempere o peru com
+                    vinho branco seco, se desejar, junto com alho, cebola, sal e pimenta.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Cubra e deixe <abbr
+                      title="deixar de molho" tabindex="0">marinar</abbr> na geladeira por pelo menos 4
+                    horas;
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Preaqueça o forno a 180 °C;
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> <abbr
+                      title="espalhar ou cobrir em camada(s)" tabindex="0">Besunte</abbr> o peru com manteiga e cubra
+                    com
+                    papel-alumínio;</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Asse até ficar cozido,
+                    regando ocasionalmente com o caldo;</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Retire o papel-alumínio no
+                    final para dourar e sirva.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/peru.jfif" alt="Peru assado servido em uma travessa">
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="receita-chester" class="card-geral" id="chester">
+      <h2 id="receita-chester" class="titulo-secundario text-start">CHESTER DE NATAL</h2>
+      <p class="texto-pequeno">Outro prato que não pode faltar nas mesas de fim de ano, o famoso
+        <strong>Chester</strong>! Veja a
+        seguir a sua receita: (<abbr
+          title="Pode ser muito confundido com o peru assado, mas na verdade é um tipo de frango" tabindex="0">?</abbr>)
+      </p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3 ">
+            <section class="col-12 md:col-6">
+              <div class="receita-card">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 chester de 3 quilos e
+                    meio</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 3 dentes de alho</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> sal a gosto</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 colher (sopa) de mostarda
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 colher (sopa) de molho de
+                    soja</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 40 g de maionese</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 10 g de manteiga</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 450 g de cebola em rodelas
+                  </li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Em um recipiente, misture a
+                    manteiga, o alho, a mostarda, a maionese e o molho
+                    de soja e o sal.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Espalhe essa mistura por
+                    todo o chester.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Use barbante culinário para
+                    amarrar as coxas e as asas do chester para evitar que a pele rasgue
+                    durante o cozimento. Cubra as extremidades com papel alumínio para não queimarem.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Cubra o refratário com
+                    papel alumínio e leve ao forno preaquecido a 180 °C por 1 hora e 20
+                    minutos.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Retire o papel alumínio,
+                    aumente a temperatura para 200 °C e asse por mais 1 hora.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Coloque em um prato ou
+                    travessa grande e sirva.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/chester.jfif" alt="Chester servido em um prato">
+        </div>
+      </div>
+    </section>
+
+    <hr class="trans">
+
+    <h2 class="titulo-secundario">SUÍNOS</h2>
+    <section aria-labelledby="receita-pernil" class="card-geral2" id="pernil">
+      <h2 id="receita-pernil" class="titulo-secundario text-start">PERNIL</h2>
+      <p class="texto-pequeno">Um prato tradicional brasileiro da ceia natalina feito a partir da pata traseira do
+        porco. Confira agora a receita do renomado <strong>Pernil de Natal</strong>:</p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3">
+            <section class="col-12 md:col-6">
+              <div class="receita-card">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 pernil de aproximadamente
+                    4 kg</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 cebolas picadas</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 tomates picados</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> meia xícara de chá
+                    de cheiro-verde picado</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 5 dentes de alho amassados
+                  </li>
+                  <li><span class="chip theme-warning warning ratio-auto w-4.5">Opcional</span> 8 grãos de
+                    pimenta-do-reino</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> sal a gosto</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 xícaras de chá de vinho
+                    branco</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 litros de água</li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Misture os temperos, exceto
+                    o pernil, e prove. Se
+                    ficar muito ácido, adicione um pouco de açúcar.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Coloque o pernil em um
+                    recipiente fundo e cubra-o com os temperos, de forma que a carne fique
+                    submersa. Leve à geladeira por 24 horas.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Transfira a carne para uma
+                    panela grande e leve ao fogo. Regue, aos poucos, com os temperos da
+                    marinada. Cozinhe até que a carne fique bem macia e o líquido reduza bem, ficando uma cor castanha.
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Transfira para uma
+                    assadeira e leve ao forno por 40 minutos até corar.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Retire, fatie, regue com o
+                    molho reduzido e sirva.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/pernil.jfif" alt="Pernil assado servido em uma travessa">
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="receita-tender" class="card-geral2" id="tender">
+      <h2 id="receita-tender" class="titulo-secundario text-start">TENDER</h2>
+      <p class="texto-pequeno">Mais um clássico da ceia de Natal, o tender é um produto de carne suína processado e
+        preparado
+        de modo específico. Confira como fazer o <strong>Tender de Natal</strong>:
+      </p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3 ">
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 tender com osso</li>
+                  <li><span class="chip theme-warning warning ratio-auto w-4.5">Opcional</span> cravo-da-Índia a
+                    gosto</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 colher de mel</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 xícaras (480 ml) de suco
+                    de laranja</li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> Com uma faca,
+                    desenhe pequenos losangos sobre o tender. No centro de cada losango, espete um
+                    cravo-da-Índia.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Em um recipiente, misture o
+                    suco de laranja com o mel.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Transfira o tender para uma
+                    assadeira e despeje a mistura de suco de laranja e mel sobre o tender.
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Leve o tender para assar em
+                    forno preaquecido a 200 °C por 1 hora e 30 minutos.</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> Para realçar o
+                    sabor, regue o tender com o caldo que fica no fundo do tabuleiro na
+                    metade do tempo.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Transfira para um prato
+                    grande ou uma travessa e sirva.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/tender.jfif" alt="Tender servido em uma travessa">
+        </div>
+      </div>
+    </section>
+
+    <hr class="trans">
+
+    <h2 class="titulo-secundario">CARBOIDRATOS</h2>
+    <section aria-labelledby="receita-arroz-passas" class="card-geral" id="arrozcompassas">
+      <h2 id="receita-arroz-passas" class="titulo-secundario text-start">ARROZ COM PASSAS</h2>
+      <p class="texto-pequeno">O acompanhamento versátil, servido tanto no almoço quanto no jantar, mais polêmico e que
+        traz discussões todo Natal, o <strong>Arroz com Uvas Passas</strong>. Porém, o mais importante é ficar
+        satisfeito e aproveitar, então confira a seguir a receita desse prato:</p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3 ">
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 colheres de sopa de
+                    azeite</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> meia cebola picada</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 3 dentes de alho picados
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 xícaras de arroz lavado
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 4 xícaras de água fervente
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> sal a gosto</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> 1 xícara de <abbr
+                      title="uvas desidratadas no forno baixo" tabindex="0">uva-passa</abbr></li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Aqueça o azeite em uma
+                    panela e refogue a cebola picada até ficar transparente.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Adicione o alho e refogue
+                    por cerca de 1 minuto, sem deixar dourar demais.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Junte o arroz lavado e
+                    misture por 1 a 2 minutos para envolver bem os grãos no refogado.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Adicione as 4 xícaras de
+                    água fervente e o sal a gosto.</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> Misture as
+                    uvas-passas, se desejar, tampe a panela e cozinhe em fogo baixo até a água secar e o arroz ficar
+                    macio.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Desligue o fogo, mantenha a
+                    panela tampada por alguns minutos e solte o arroz com um garfo antes de servir.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/arrozpassas.jfif" alt="Arroz com passas servido em uma travessa">
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="receita-farofa" class="card-geral" id="farofa">
+      <h2 id="receita-farofa" class="titulo-secundario text-start">FAROFA</h2>
+      <p class="texto-pequeno">Por mais que seja um prato simples, no Natal ele ganha destaque, a <strong>Farofa de
+          Natal</strong>:
+      </p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3">
+            <section class="col-12 md:col-6">
+              <div class="receita-card">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 xícara (chá) de bacon
+                    cortado em pequenos cubinhos (150 g)</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 cebola grande picada
+                    (≈150 g)</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> 1 xícara (chá) de
+                    ameixa preta picada (150 g)</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> 1 xícara (chá) de
+                    castanhas-do-Pará (ou castanhas-de-caju) torradas e picadas (100 g)</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1/2 xícara (chá) de azeite
+                    (120 ml)</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 xícaras (chá) de farinha
+                    de mandioca (300 g)</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> sal a gosto</li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Numa panela, frite o bacon
+                    em sua própria gordura.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Adicione a cebola e <abbr
+                      title="cozinhar ingredientes picados em pouca gordura quente, mexendo com frequência"
+                      tabindex="0">refogue</abbr> até que murche.</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> Acrescente a
+                    ameixa preta e as castanhas, se desejar, e misture ao refogado.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Adicione o azeite e, aos
+                    poucos, a farinha de mandioca, mexendo até obter uma farofa úmida.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Tempere com sal a gosto e
+                    sirva.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/farofa.jfif" alt="Farofa de Natal">
+        </div>
+      </div>
+    </section>
+
+    <hr class="trans">
+
+    <h2 class="titulo-secundario">SOBREMESAS</h2>
+    <section aria-labelledby="receita-pave" class="card-geral2" id="pave">
+      <h2 id="receita-pave" class="titulo-secundario text-start">PAVÊ TRADICIONAL</h2>
+      <p class="texto-pequeno">O popular e memorável <strong>Pavê de Natal</strong> com a infame e repetitiva piada: "É
+        pavê ou <i>pacumê</i>?". Veja a seguir a receita de Pavê Tradicional:</p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3 ">
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 lata de creme de leite
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 lata de leite</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 latas de leite condensado
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 gemas de ovo de galinha
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 colheres de maisena</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 3 colheres de chocolate em
+                    pó ou achocolatado</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> biscoito maisena</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> leite para molhar os
+                    biscoitos</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> raspas de
+                    chocolate</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> manteiga sem sal
+                    ou margarina para ajustar o ponto</li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Misture uma lata de leite
+                    condensado, as gemas, a maisena e o leite.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Cozinhe até formar um creme
+                    e reserve.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Misture a outra lata de
+                    leite condensado com o chocolate e um pouco de manteiga ou margarina, se necessário para o ponto.
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Cozinhe até formar um creme
+                    tipo brigadeiro.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Desligue o fogo e junte o
+                    creme de leite ao creme de chocolate.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Na montagem, coloque
+                    primeiro o creme branco.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Mergulhe os biscoitos no
+                    leite e distribua-os sobre o creme branco.</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> Acrescente as
+                    raspas de chocolate sobre o creme preto.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Leve à geladeira por 2
+                    horas.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/pavê.jfif" alt="Pavê tradicional servido em uma travessa"
+            title="Pavê Tradicional">
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="receita-rabanada" class="card-geral2" id="rabanada">
+      <h2 id="receita-rabanada" class="titulo-secundario text-start">RABANADA</h2>
+      <p class="texto-pequeno">Sobremesa irresistível e fácil de fazer, o prato que perfuma a casa inteira e traz o
+        sabor do Natal para a mesa, a <strong>Rabanada</strong>. Veja a seguir sua receita:
+      </p>
+      <div class="row g-4">
+        <div class="col-12 lg:col-8">
+          <div class="row g-3 ">
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>INGREDIENTES</h3>
+                <ul>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 pão francês amanhecido
+                    cortado em fatias</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 2 ovos</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> 1 xícara de leite</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> óleo ou outra gordura para
+                    fritar</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> açúcar para
+                    finalizar</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> canela em pó para
+                    finalizar</li>
+                </ul>
+              </div>
+            </section>
+            <section class="col-12 md:col-6">
+              <div class="receita-card ">
+                <h3>PREPARO</h3>
+                <ol>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Bata os ovos com o leite.
+                  </li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Passe rapidamente as fatias
+                    de pão pela mistura, sem deixá-las encharcar.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Aqueça o óleo em fogo
+                    médio.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Frite as fatias dos dois
+                    lados até ficarem douradas e retire-as sobre papel absorvente.</li>
+                  <li><span class="chip theme-warning ratio-auto w-4.5">Opcional</span> Misture açúcar e
+                    canela e polvilhe sobre as rabanadas ainda quentes.</li>
+                  <li><span class="chip theme-success active ratio-auto w-4.5">Essencial</span> Sirva em seguida.</li>
+                </ol>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="col-12 lg:col-4">
+          <img class="imagem" src="imagens/rabada.jfif" alt="rabanada" title="Rabanada">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="container my-5 py-3" aria-labelledby="veja-tambem-comidas">
+    <h2 id="veja-tambem-comidas" class="titulo-secundario">VEJA TAMBÉM:</h2>
+    <div class="row g-3">
+      <div class="col-12 md:col-6">
+        <article class="card topic-card text-white h-100">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title titulo-secundario">TRADIÇÕES</h2>
+            <p class="card-text">Encante-se com os costumes que dão vida à época mágica do ano. Venha conhecer a magia
+              do Natal!</p>
+            <a href="costumes.html" class="btn-solid mt-auto align-self-start">Saiba mais</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 md:col-6">
+        <article class="card topic-card text-white h-100">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title titulo-secundario">HISTÓRIA</h2>
+            <p class="card-text">Viaje no tempo e descubra como o Natal surgiu no mundo. Conheça a origem desta
+              tradição!</p>
+            <a href="historia.html" class="btn-solid mt-auto align-self-start">Saiba mais</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    <hr>
+    <h2>Discentes</h2>
+    <p>&copy; 2026 Encanto Natalino</p>
+    <ul class="row list-unstyled">
+      <li class="col-12 col-md-4">José Gabriel de Melo Miranda Farias<span class="d-block">20261174010002</span>
+      </li>
+      <li class="col-12 col-md-4">Pedro Lucas Tomaz Belmiro de Souza<span class="d-block">20261174010028</span>
+      </li>
+      <li class="col-12 col-md-4">Nicolas Sean de Moura Cabral<span class="d-block">20261174010049</span></li>
+    </ul>
+  </footer>
+
+
+</body>
+
+</html>
